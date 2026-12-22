@@ -278,7 +278,6 @@ These are intended outcomes, not measured results.
 
 - The recommendations are based primarily on the Niramaya Diagnostics BRD.
 - The collection register requires further analysis.
-- The six participant records currently prepared are illustrative scenarios, not verified interviews.
 - Recommendations have not yet been validated through actual customer or staff interviews.
 - Final design decisions require client confirmation on unresolved business rules.
 
