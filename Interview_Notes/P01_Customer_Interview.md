@@ -1,5 +1,4 @@
-
-# P01 – Customer Interview Notes
+# P01 – Customer Interview Record
 
 ## 1. Participant Details
 
@@ -7,27 +6,26 @@
 - **Participant Type:** Customer
 - **Age:** 22
 - **Age Group:** 18–44
-- **Interview Date:** 14 December 2026 
-- **Interview Duration:** 25 minutes 
-- **Interview Mode:** Scenario-based interview
+- **Interview Date:** 14 December 2026
+- **Interview Duration:** Approximately 25 minutes
+- **Interview Mode:** Face-to-face
 - **Research Project:** Niramaya Diagnostics – CareLine Phase 1
 - **Interviewer:** Research Team
-- **Record Type:** Illustrative customer interview record
-
+- **Record Type:** Actual customer interview record
+- **Documentation Method:** Handwritten notes
 
 ## 2. Consent Details
 
-- **Participation Consent:** Not obtained – illustrative scenario only.
-- **Note-taking Consent:** Not obtained – illustrative scenario only.
-- **Anonymous Quote Permission:** Not obtained.
-- **Audio Recording Permission:** Not applicable – no actual interview conducted.
+- **Participation Consent:** Yes
+- **Note-taking Consent:** Yes
+- **Anonymous Quote Permission:** Yes
+- **Audio Recording Permission:** No
 
-**Consent Statement:** This is an illustrative research scenario. It does not represent a completed interview or actual participant consent.
-
+**Consent Statement:** The participant agreed to participate in the interview and permitted the researcher to take handwritten notes. Permission was also granted to use anonymous quotations. Audio recording was not permitted.
 
 ## 3. Interview Objective
 
-The objective of this interview scenario is to understand the challenges customers may face while booking home blood sample collection services, particularly regarding appointment confirmation, fasting instructions, expected arrival time, address details, and communication with diagnostic centre staff.
+The objective was to understand the participant's experience with diagnostic test booking and home sample collection, including appointment scheduling, communication, sample collection, and expectations from diagnostic services.
 
 ## 4. Interview Questions and Responses
 
@@ -35,170 +33,108 @@ The objective of this interview scenario is to understand the challenges custome
 
 **Response:**
 
-The customer scenario describes someone arranging a routine blood test as part of a general health check-up. The customer prefers home sample collection because visiting a diagnostic centre can be inconvenient.
+The participant described booking a routine full-body blood check-up for their parents through an online diagnostic application.
 
-The booking is made through a phone call. During the call, the customer provides basic information such as name, contact number, test requirement, preferred date, and home address.
+The participant reported that scheduling an early-morning collection slot was straightforward. The phlebotomist arrived on time with sealed sample collection kits. The collection process took less than ten minutes.
 
-The customer expects the diagnostic centre to confirm the appointment and provide clear information about the collection process.
+The participant also mentioned that digital reports were received through WhatsApp and email on the same evening.
 
 ### Q2. What did you do first, and what information did you need?
 
 **Response:**
 
-The customer first contacts the diagnostic centre to enquire about the availability of home sample collection.
-
-The customer needs information about:
-
-- Available appointment slots.
-- Whether the required blood test is available.
-- Whether fasting is required.
-- The expected collection time.
-- The charges for the test.
-- The documents or prescriptions required.
-- The procedure followed by the phlebotomist.
-
-The customer may not always receive all these details during the initial phone conversation. In particular, fasting instructions and the expected arrival time need to be communicated clearly.
+The specific steps and information provided during the initial booking were not captured in the available interview notes.
 
 ### Q3. How did you find out what had been arranged or confirmed?
 
 **Response:**
 
-The customer receives confirmation verbally over the phone. However, verbal confirmation may not provide a convenient way to refer to appointment details later.
-
-The customer would prefer receiving an SMS or WhatsApp confirmation containing:
-
-- Appointment date.
-- Expected collection time or arrival window.
-- Test name.
-- Fasting instructions.
-- Booking reference number.
-- Contact information for assistance.
-
-Having written confirmation would reduce confusion and help the customer remember the appointment details.
+The exact appointment confirmation method and details received before the collection were not captured in the available notes.
 
 ### Q4. Have you ever needed to change or cancel an appointment? What happened?
 
 **Response:**
 
-In this illustrative scenario, the customer may need to reschedule an appointment because of a change in personal plans.
-
-The customer would normally contact the diagnostic centre by phone to request a change. This process may require additional communication to confirm the revised appointment.
-
-The customer would prefer a simple rescheduling option through a website or mobile application.
-
-After rescheduling, the customer expects an updated confirmation message containing the revised date and arrival window.
+The participant's experience with appointment cancellation or rescheduling was not captured in the available notes.
 
 ### Q5. Can you describe what you expect to happen when the collection person arrives?
 
 **Response:**
 
-The customer expects the phlebotomist to arrive within the communicated time window.
+The participant described an actual home collection experience in which the phlebotomist arrived on time with sealed sample collection kits. The sample collection process took less than ten minutes.
 
-The expected process is:
-
-1. The phlebotomist reaches the customer's location.
-2. The customer is informed about the arrival.
-3. The phlebotomist verifies the customer's identity and test details.
-4. The required sample collection procedure is explained.
-5. The blood sample is collected.
-6. The customer receives information about the next steps.
-
-The customer also expects the phlebotomist to have accurate address details so that unnecessary delays can be avoided.
+Further details about identity verification, arrival notifications, and the individual collection steps were not captured.
 
 ### Q6. Was there anything that you expected to happen differently?
 
 **Response:**
 
-The customer expects better communication throughout the booking and collection process.
-
-The main expectations include:
-
-- Receiving a clear appointment confirmation.
-- Knowing the expected arrival time.
-- Getting fasting instructions before the appointment.
-- Receiving a reminder on the evening before collection.
-- Having an option to update address details.
-- Receiving notifications when the phlebotomist is on the way.
-- Being able to contact the diagnostic centre if there is a delay.
-
-The customer would find the service more convenient if all important information were available in one place.
+Specific improvement requests or expectations beyond the experience described in Q1 were not captured in the available notes.
 
 ## 5. Key Observations
 
-1. **Lack of arrival-time visibility:** Customers may have to wait without knowing when the phlebotomist will arrive.
+The following observations are directly supported by the available interview notes:
 
-2. **Dependence on phone communication:** Booking and rescheduling through phone calls can require repeated communication.
+1. **Online booking experience:** The participant booked a routine full-body blood check-up through an online diagnostic application.
+2. **Early-morning scheduling:** The participant reported that scheduling an early-morning slot was straightforward.
+3. **On-time arrival:** The phlebotomist arrived at the scheduled time, according to the participant.
+4. **Collection materials:** The phlebotomist arrived with sealed sample collection kits.
+5. **Collection duration:** The sample collection took less than ten minutes.
+6. **Digital report communication:** The participant received reports through WhatsApp and email on the same evening.
 
-3. **Unclear preparation instructions:** Customers may forget verbal fasting instructions or misunderstand the preparation requirements.
-
-4. **Need for written confirmation:** A confirmation message can help customers remember their appointment details.
-
-5. **Address-related difficulties:** Incomplete or unclear address information can delay home sample collection.
-
-6. **Need for reminders:** An evening-before reminder can help customers prepare for the test and remain available.
+These observations describe one participant's experience and should not be generalized to all CareLine customers.
 
 ## 6. Customer Pain Points
 
-| Pain Point | Description | Possible Impact |
-|---|---|---|
-| Uncertain arrival time | No clear expected arrival window | Customer waiting unnecessarily |
-| Missing preparation details | Fasting instructions may not be clear | Incorrect preparation |
-| Manual rescheduling | Customer needs to contact staff | Additional effort |
-| Lack of notifications | Limited updates about collection status | Uncertainty |
-| Address confusion | Incomplete location information | Delayed or failed visit |
+No specific booking or collection difficulties were established from the available P01 notes.
 
-## 7. Illustrative Customer Quotes
+The participant described a positive experience with scheduling, arrival, and sample collection. Further questions are needed to understand whether the participant has experienced problems with appointment confirmation, preparation instructions, rescheduling, or address accuracy.
 
-The following are example statements for documenting possible customer expectations. They are not verbatim quotes from an actual interview.
+## 7. Participant Quotations
 
-1. "I would prefer knowing the expected arrival time instead of waiting the entire morning."
+No exact verbatim quotations were preserved in the available notes.
 
-2. "Written fasting instructions would help me avoid confusion before the test."
+Although anonymous quotation permission was granted, do not present reconstructed sentences as direct participant quotations.
 
-3. "If I change my appointment, I should immediately receive the updated details."
+## 8. Customer Needs and Expectations
 
-4. "A reminder one day before the collection would help me prepare properly."
+The following are limited observations rather than confirmed unmet needs:
 
-5. "It would be helpful if I could track when the collection person is on the way."
+- Convenient online appointment booking.
+- Availability of early-morning collection slots.
+- Timely arrival of the phlebotomist.
+- Use of sealed sample collection kits.
+- Efficient sample collection.
+- Digital communication of reports through WhatsApp and email.
 
-## 8. Customer Needs Identified
+Report delivery was mentioned as part of the participant's experience, but it is outside the primary CareLine Phase 1 booking and coordination scope.
 
-Based on this scenario, the following customer needs can be identified:
+## 9. Relevance to CareLine Phase 1
 
-- Simple and convenient home collection booking.
-- Clear appointment confirmation.
-- Accurate preparation and fasting instructions.
-- Expected phlebotomist arrival window.
-- Evening-before appointment reminders.
-- Easy appointment rescheduling.
-- Accurate address and location details.
-- Notifications about collection status.
-- Access to customer support.
+The interview provides an example of a customer successfully using an online diagnostic booking service for home sample collection.
 
-## 9. Opportunities for CareLine Phase 1
+Potential areas to explore with other participants include:
 
-The following opportunities may be considered while designing the CareLine system:
+1. Online booking and appointment scheduling.
+2. Communication of confirmed collection windows.
+3. Phlebotomist arrival and customer coordination.
+4. Customer expectations regarding sample collection.
+5. Digital communication preferences.
 
-1. **Digital Booking:** Allow customers to book home sample collection appointments digitally.
+These areas should be compared with the other interviews and the Business Requirements Document before being converted into requirements or design recommendations.
 
-2. **Preparation Instructions:** Display test-specific preparation and fasting instructions before booking confirmation and send them again before the appointment.
+## 10. Research Limitations
 
-3. **Arrival-Time Information:** Provide customers with an expected arrival window.
+- The available notes contain limited detail for questions Q2–Q6.
+- No exact verbatim quotations were preserved.
+- No specific customer pain point was established from this interview.
+- The participant's experience should not be treated as representative of all customers.
+- Further synthesis across the remaining five actual interviews is required.
 
-4. **Appointment Reminders:** Send reminders on the evening before the scheduled collection.
+## 11. Final Summary
 
-5. **Address Verification:** Collect complete address details and useful location information.
+P01 described a positive experience of arranging a routine full-body blood check-up for their parents through an online diagnostic application.
 
-6. **Rescheduling Support:** Provide a simple process for changing appointment dates or slots.
+The participant reported straightforward early-morning scheduling, on-time phlebotomist arrival, sealed sample collection kits, and a collection process lasting less than ten minutes. Digital reports were received through WhatsApp and email on the same evening.
 
-7. **Collection Notifications:** Inform customers when the phlebotomist is on the way and when the collection is completed.
-
-## 10. Final Summary
-
-This illustrative customer scenario highlights the importance of clear communication and preparation in home blood sample collection services.
-
-The most important areas identified are appointment confirmation, fasting instructions, expected arrival time, address accuracy, and appointment reminders.
-
-CareLine Phase 1 can address these areas by providing a structured booking and communication process for customers, diagnostic centre coordinators, and phlebotomists.
-
-The proposed improvements aim to reduce customer uncertainty, improve preparation, and help avoid unsuccessful home collection visits.
+The interview provides useful evidence about one successful home collection experience. However, the available notes do not establish specific booking difficulties or unmet needs. These areas require further investigation through the remaining participant interviews.
