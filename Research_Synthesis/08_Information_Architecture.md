@@ -254,4 +254,8 @@ The following are excluded from Phase 1:
 
 ## 11. Validation
 
-This architecture is a proposed structure derived from the BRD. It should be reviewed with the client and validated through actual customer and staff feedback before finalizing navigation and permissions.
+This information architecture is a proposed structure derived primarily from the Niramaya Diagnostics BRD, Version 1.0.Six customer and staff interviews have been conducted using handwritten notes. Audio recordings were not made because participants did not permit recording.
+
+The interview notes should be reviewed and synthesised before using participant feedback to validate or modify the proposed navigation structure.
+
+The final user roles, permissions, navigation, management requirements, and appointment statuses must be confirmed with the client before 
