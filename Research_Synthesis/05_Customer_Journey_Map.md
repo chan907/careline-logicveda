@@ -85,8 +85,7 @@ The coordinator reads out or types the tests and their prices.
 
 **Design Opportunity:**
 
-Provide a clear test selection and booking review process.
-
+The system must not interpret prescriptions or recommend diagnostic tests. Test selection must follow the approved client process.
 The system should not interpret prescriptions or suggest tests.
 
 ### Stage 3: Appointment Scheduling
@@ -105,7 +104,7 @@ The system should not interpret prescriptions or suggest tests.
 
 **Current Process:**
 
-The coordinator offers a one-hour collection window, usually for the following morning between 6 AM and 10 AM, and collects the address verbally.
+The coordinator offers a one-hour collection window within the available home collection operating hours.
 
 **Identified Problems:**
 
@@ -320,8 +319,8 @@ CareLine Phase 1 should improve the experience through structured booking, prepa
 
 ## 11. Evidence and Research Status
 
-- The current-state journey is based on the Niramaya Diagnostics BRD.
-- The documented process is not a verified observation of every individual customer journey.
-- The six participant records in the Interview_Notes folder are illustrative scenarios, not completed real interviews.
-- Customer emotions and satisfaction levels have not been measured.
-- The proposed future-state improvements require validation through actual customer and staff research.
+- Six customer and staff interviews were conducted using handwritten notes.
+- Audio recordings were not made because participants did not permit recording.
+- The current-state journey is based on the BRD and has not yet been individually validated against all six interview notes.
+- Customer emotions and satisfaction levels have not been systematically measured.
+- Proposed future-state improvements require validation against the interview findings and client requirements.
