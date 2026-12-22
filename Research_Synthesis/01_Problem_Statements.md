@@ -213,10 +213,10 @@ CareLine Phase 1 aims to improve the booking and collection experience through s
 
 ## 8. Evidence and Research Status
 
-The business problems documented above are derived from the Niramaya Diagnostics Business Requirements Document.
+The business problems documented in this file are derived from the Niramaya Diagnostics Business Requirements Document (BRD), Version 1.0.
 
-The six participant records in the Interview_Notes folder are illustrative scenarios and are not verified interviews.
+Six customer and staff interviews were conducted as part of the CareLine Phase 1 research. Interview information was captured through handwritten notes. Audio recordings were not made because participants did not permit recording.
 
-No problem statement in this document is attributed to an actual participant quotation.
+The interview findings have not yet been fully synthesised into this problem statement document. Therefore, the problems listed above should be treated as BRD-derived business problems rather than findings independently validated by all six interviews.
 
-Actual customer and staff interviews must be conducted before these statements are presented as interview-validated findings.
+No participant quotation or individual experience is attributed to an interview unless it has been verified against the original interview notes.
