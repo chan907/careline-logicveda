@@ -176,12 +176,12 @@ The priority rule for fasting customers requires confirmation from the client.
 | No. | Finding | Supporting Evidence | Design Implication |
 |---|---|---|---|
 | 1 | Home collection is a major service | Approximately 650 home collections daily | Structured booking and coordination |
-| 2 | Failed visits create operational waste | One in six visits fails | Reminders and failure management |
+| 2 | Failed visits create operational waste | According to the BRD, approximately one in six home collection visits fails | Reminders and failure management |
 | 3 | Arrival-time information is insufficient | One-hour collection windows | Expected arrival updates |
 | 4 | Preparation instructions need consistency | Instructions depend on coordinator communication | Standardised test preparation |
 | 5 | Address details need improvement | Addresses collected verbally | Structured address capture |
 | 6 | Coordination is manual | Spreadsheet and WhatsApp workflow | Centralised coordinator day list |
-| 7 | Visit status visibility is limited | Delayed failure reporting | Real-time status updates |
+| 7 | Visit status visibility is limited | Delayed failure reporting | Timely visit status updates |
 | 8 | Centre queues become crowded | High volume between 7 AM and 9 AM | Combined queue management |
 
 ## 5. Priority Areas for Design
@@ -231,11 +231,11 @@ These questions should be clarified with the client before finalising the releva
 
 ## 7. Research Limitations and Validation Status
 
-- Findings in this document are based on the Business Requirements Document.
-- The collection register still needs to be analysed to validate visit failures, booking patterns, and arrival delays.
-- The six participant records currently prepared are illustrative scenarios, not verified interviews.
-- No customer quotation is treated as actual research evidence.
-- Actual customer and staff interviews are required to validate customer needs and operational assumptions.
+- Six customer and staff interviews were conducted.
+- Interview information was collected through handwritten notes.
+- Audio recordings were not made because participants did not permit recording.
+- Findings from interviews should be included only after reviewing and synthesising the actual notes.
+- No unverified quotations or participant experiences are presented as research evidence.
 
 ## 8. Conclusion
 
