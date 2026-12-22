@@ -19,7 +19,7 @@ These themes help identify the areas that require attention during the design of
 
 **Evidence note:** This mapping is based on the documented business requirements and current process. It is not presented as a synthesis of completed participant interviews.
 
-## 3. Identified Research Themes
+## 3. Identified Business Problem Themes
 
 ### Theme 1: Customer Communication
 
@@ -238,7 +238,9 @@ These themes provide a structured foundation for developing customer journeys, i
 
 ## 9. Evidence and Research Status
 
-- The themes are derived from the Niramaya Diagnostics BRD.
-- No illustrative participant quotation is treated as verified research evidence.
-- Actual customer and staff interviews are still required.
-- Final research themes should be validated against real participant responses and the collection register.
+- The six affinity themes presented in this document are derived from the Niramaya Diagnostics BRD.
+- Six customer and staff interviews were conducted separately using handwritten notes.
+- Audio recordings were not made because participants did not permit recording.
+- Interview observations have not yet been fully synthesised into these affinity groups.
+- No illustrative participant quotation is presented as verified research evidence.
+- The themes should be reviewed and refined using actual interview notes and the collection register.
