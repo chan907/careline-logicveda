@@ -36,10 +36,10 @@ The following assumptions are proposed for planning and require validation.
 
 | ID | Assumption | Validation Required |
 |---|---|---|
-| A01 | CareLine will support both home collection and centre appointment workflows. | Confirm with client. |
+| A01 | CareLine may support home collection and centre appointment workflows. | Confirm whether customers can directly book centre appointments or whether centre visits are handled through front-desk registration. |
 | A02 | Coordinators will continue handling bookings received through phone and WhatsApp. | Confirm whether these channels remain available. |
 | A03 | Each appointment will have a unique identifier. | Confirm identifier format. |
-| A04 | Customers will receive booking confirmation and preparation instructions. | Confirm communication channels. |
+| A04 | Customers are expected to receive booking confirmation and preparation instructions. | Confirm communication channels and the method for sending the evening-before preparation reminder. |
 | A05 | Phlebotomists will be able to access their assigned visit information. | Confirm device and access requirements. |
 | A06 | Appointment statuses will be updated during the collection process. | Confirm status definitions. |
 | A07 | Customer and patient details will be stored for appointment management. | Confirm data retention requirements. |
@@ -59,11 +59,14 @@ The following constraints are documented in the BRD and must be considered durin
 
 ### 4.2 Appointment Constraints
 
-- Home collection uses a one-hour appointment window.
-- Fasting duration should be 8–12 hours.
-- Water is allowed during fasting.
+- Home collection appointments use a one-hour collection window.
+- Home collection is available from 6:00 AM–11:00 AM and 4:00 PM–6:00 PM.
+- Fasting duration should be 8–12 hours, with water allowed.
 - Fasting beyond 14 hours is not acceptable.
 - Children under 5 years are not eligible for home collection.
+- Preparation instructions must be communicated before booking confirmation and again on the evening     before collection.
+- The coordinator must not interpret prescriptions or recommend additional tests.
+- The reason for the test should not be requested from the customer.
 
 ### 4.3 Failed Visit Constraints
 
@@ -143,18 +146,15 @@ The following points are not fully specified in the available BRD information an
 
 ## 9. Research Limitations
 
-- The existing problem statements and synthesis documents are primarily based on the BRD.
-- The provisional personas and proposed user flows have not yet been validated through actual user research.
-- Actual customer and staff interviews are still required.
-- Consent must be obtained and recorded for real research participants.
-- Client confirmation is required for unresolved operational and technical questions.
+- Audio recordings were not made because participants did not permit recording.
+- The actual interview notes must be reviewed and synthesised before participant feedback is used to     validate the proposed personas, user flows, and design recommendations.
+- No unverified participant quotations or experiences should be presented as research evidence.
+- Client confirmation is still required for unresolved business rules, technical dependencies, and operational questions.
 
 ---
 
 ## 10. Conclusion
 
-CareLine Phase 1 must be planned around the documented operational requirements and business rules of Niramaya Diagnostics.
+CareLine Phase 1 must be planned around the documented operational requirements, business rules, and constraints of Niramaya Diagnostics.The project team should validate proposed assumptions, resolve open questions, and confirm technical dependencies before finalising the system requirements.
 
-The project team should validate assumptions, resolve open questions, and confirm technical dependencies before finalizing the system requirements.
-
-This document should be updated whenever new information is confirmed by the client or actual user research.
+The six completed customer and staff interviews should be synthesised using the original handwritten notes. Verified findings should be incorporated into the relevant research and design documents.This document should be updated whenever new information is confirmed through client discussions, operational clarification, or actual user research.
