@@ -220,14 +220,20 @@ The current process may delay reporting failed visits until the end of the round
 ---
 
 ## 11. Scope and Limitations
-
-These flows focus on appointment booking and sample collection.
+These flows focus on appointment booking and sample collection for CareLine Phase 1.
 
 The following are outside the current Phase 1 scope:
 
-- Report generation and delivery.
-- Payment processing.
-- Route planning and optimization.
-- Visual design and branding.
+Diagnostic report generation and delivery.
 
-These flows are proposed based on the BRD and should be validated through actual customer and staff research before final implementation.
+Payment processing.
+
+Phlebotomist route planning and optimisation.
+
+Visual design and branding.
+
+The proposed flows are primarily based on the Niramaya Diagnostics BRD, Version 1.0.
+
+Six customer and staff interviews have also been conducted using handwritten notes. Audio recordings were not made because participants did not permit recording.
+
+The interview notes must be reviewed and synthesised before their findings are used to validate or modify these proposed flows. Open business questions must be confirmed with the client before finalising the relevant design decisions.
