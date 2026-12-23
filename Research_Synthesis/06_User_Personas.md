@@ -15,7 +15,7 @@ These personas represent the two primary user groups interacting with the CareLi
 1. Customers and family members who arrange diagnostic appointments.
 2. Diagnostic centre staff responsible for booking coordination and customer queue management.
 
-These provisional personas are based on the roles, business context, and operational requirements described in the BRD. They must be validated and refined through actual customer and staff interviews.
+These personas are provisional and based on the CareLine BRD and available research records. Six customer and front-desk staff interviews have been conducted using handwritten notes. The personas must be checked against the actual interview notes before being treated as research-validated.
 
 ## 3. Persona 1 – Customer / Family Booking User
 
@@ -27,12 +27,6 @@ These provisional personas are based on the roles, business context, and operati
 - **Location:** Pune
 - **Technology Context:** May use mobile phones, phone calls, or WhatsApp to communicate with the diagnostic centre.
 - **Language Consideration:** English
-
-### Background
-
-A customer or family member needs to arrange diagnostic tests for themselves or another family member. They may prefer home sample collection to avoid travelling to a diagnostic centre.
-
-In some cases, the person making the booking may not be physically present with the patient during sample collection. Customers may also need clear information about appointment timing, address details, and fasting requirements.
 
 ### Goals
 
@@ -74,6 +68,8 @@ In some cases, the person making the booking may not be physically present with 
 
 ## 4. Persona 2 – Diagnostic Operations Staff
 
+- **Role Clarification:** The BRD describes home collection coordination and diagnostic centre front-desk operations. These responsibilities may overlap but should be validated separately with staff.
+  
 ### User Profile
 
 - **Persona ID:** U02
@@ -148,20 +144,24 @@ The following requirements are important across both personas:
 8. Reduced manual work for staff.
 9. Accessible and readable interface design.
 
-## 7. Persona Validation Plan
+## 7. Persona Validation Status
 
-The following activities are required before these personas can be treated as research-validated:
+- Six customer and front-desk staff interviews have been conducted.
+- Interview records were prepared using handwritten notes.
+- Audio recordings were not made because participants did not permit recording.
+- Actual interview notes must be reviewed to validate persona goals, needs and pain points.
+- Unsupported demographic and behavioural assumptions must be removed or clearly labelled.
+- Each interview-derived persona detail must reference a participant code.
+- BRD-derived details must reference the relevant business requirement.
 
-- Validate customer needs through actual customer interviews.
-- Include customers who book for family members.
-- Include older customers in the research where possible.
-- Validate coordinator workflows through staff interviews.
-- Validate front-desk requirements through staff interviews.
-- Record consent for every interview.
-- Replace assumptions with verified participant observations.
-- Link persona needs and pain points to actual interview evidence.
+## 8. Evidence and Source Notes
 
-## 8. Conclusion
+- Interview-derived details are linked to participant codes P01–P06.
+- Operational details are referenced from the CareLine Phase 1 BRD.
+- Details without supporting evidence remain provisional assumptions.
+- No participant identity or personally identifiable information is included.
+
+## 9. Conclusion
 
 The two provisional personas represent the primary user groups identified for CareLine Phase 1.
 
