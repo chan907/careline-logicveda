@@ -83,10 +83,6 @@ The coordinator reads out or types the tests and their prices.
 - Test information is handled manually.
 - Customers depend on coordinator communication for booking details.
 
-**Design Opportunity:**
-
-The system must not interpret prescriptions or recommend diagnostic tests. Test selection must follow the approved client process.
-The system should not interpret prescriptions or suggest tests.
 
 ### Stage 3: Appointment Scheduling
 
@@ -132,7 +128,9 @@ Provide structured appointment scheduling with a clear collection window and acc
 
 **Current Process:**
 
-The coordinator communicates fasting instructions during the booking call if the requirements are remembered.
+**Current Process:**
+
+The coordinator communicates applicable fasting and preparation instructions during the booking process. The BRD requires preparation instructions before confirmation and again on the evening before collection.
 
 **Identified Problems:**
 
@@ -274,7 +272,20 @@ Provide an appropriate next step when a collection visit fails.
 6. Failed visits may not be reported immediately.
 7. Customers may need additional communication to arrange the next step.
 
-## 7. Proposed Future-State Improvements
+## 7. Operational Evidence from the BRD
+
+| Operational Metric | BRD Figure | Relevance |
+|---|---:|---|
+| Daily customers | Approximately 1,900 | Overall service volume |
+| Daily home collections | Approximately 650 | Home collection workload |
+| Home collection failure rate | Approximately 1 in 6 | Unsuccessful visits |
+| Time lost per failed visit | Approximately 40 minutes | Operational inefficiency |
+| Collection centres | 11 | Service coverage |
+| Phlebotomists | 34 | Collection workforce |
+| Coordination desk staff | 3 | Booking and coordination workload |
+| Peak centre hours | 7 AM–9 AM | Queue pressure |
+
+## 8. Proposed Future-State Improvements
 
 | Journey Stage | Proposed Improvement |
 |---|---|
@@ -286,7 +297,7 @@ Provide an appropriate next step when a collection visit fails.
 | Arrival | Expected arrival and delay information |
 | Collection | Clear status tracking and failed-visit next steps |
 
-## 8. Important Business Rules
+## 9. Important Business Rules
 
 The following rules are documented in the BRD:
 
@@ -300,7 +311,7 @@ The following rules are documented in the BRD:
 
 These rules should guide the design of the booking and collection workflow.
 
-## 9. Open Questions Requiring Client Confirmation
+## 10. Open Questions Requiring Client Confirmation
 
 1. How precisely should the customer be informed about the phlebotomist's arrival?
 2. Until what time can a home visit be cancelled or changed?
@@ -309,7 +320,7 @@ These rules should guide the design of the booking and collection workflow.
 5. Is a failed home collection visit chargeable?
 6. What does REACHED mean when recorded earlier than the collection window?
 
-## 10. Conclusion
+## 11. Conclusion
 
 The current home collection journey involves several manual activities and communication steps.
 
@@ -317,7 +328,7 @@ The major problems occur during appointment scheduling, test preparation, addres
 
 CareLine Phase 1 should improve the experience through structured booking, preparation reminders, accurate address collection, expected arrival information, and better coordinator visibility.
 
-## 11. Evidence and Research Status
+## 12. Evidence and Research Status
 
 - Six customer and staff interviews were conducted using handwritten notes.
 - Audio recordings were not made because participants did not permit recording.
